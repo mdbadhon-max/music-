@@ -1,0 +1,6 @@
+{
+  "name": "MediaBox Player",
+  "description": "High-fidelity modern Material 3 Music and Video player featuring equalizer, background playback, local media scanning, playlist management, and subtitle support.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
