@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    
+    <!-- MediaBox Theme Colors -->
+    <color name="background_dark">#0F0F1E</color>
+    <color name="card_dark">#1A1A2E</color>
+    <color name="primary_color">#FF2A54</color> <!-- Vibrant Rose Red -->
+    <color name="secondary_color">#00F2FE</color> <!-- Electric Cyan -->
+    <color name="text_primary">#EAEAEA</color>
+    <color name="text_secondary">#9E9E9E</color>
+    <color name="accent_gold">#FFD700</color>
+</resources>
